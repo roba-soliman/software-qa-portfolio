@@ -1,6 +1,6 @@
 # Software QA Portfolio
 
-Hello, I'm Roba Soliman, a Software Quality Assurance Engineer with three years of experience in testing web applications, REST APIs, ERP systems, and AI-powered web applications.
+Hello! I'm Roba Soliman, a Software Quality Assurance Engineer with three years of experience in testing web applications, REST APIs, ERP systems, and AI-powered web applications.
 
 ## Technical Skills
 
@@ -13,14 +13,12 @@ Hello, I'm Roba Soliman, a Software Quality Assurance Engineer with three years 
 - Regression Testing
 - End-to-End Testing
 
-## Portfolio Projects
+## Portfolio
 
-- Manual Testing Project
-- API Testing with Postman
-- SQL Validation (Planned)
-- Playwright Automation (Planned)
-- AI Safety & LLM Evaluation (Planned)
+This repository contains practical QA projects demonstrating my approach to manual testing, API testing, SQL validation, AI evaluation, and test automation.
+
+This portfolio is continuously updated with practical QA projects that reflect my professional experience and ongoing development in software testing and test automation.
 
 ## Connect with Me
 
-- LinkedIn: [Roba Soliman] (www.linkedin.com/in/roba-soliman-qa)
+- LinkedIn: [Roba Soliman](https://www.linkedin.com/in/roba-soliman-qa)
